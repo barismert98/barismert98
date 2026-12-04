@@ -21,6 +21,10 @@ Computer engineer from Ankara (Çankaya University, 2026). I build small, finish
 - [Morse Trainer](https://github.com/barismert98/flipper-morse-trainer): learn Morse code from zero, level by level.
 - [PC Shutdown Timer](https://github.com/barismert98/flipper-pc-shutdown): a countdown that shuts down a PC over a Bluetooth LE beacon, with a cross-platform Python listener.
 
+**Web**
+
+- [Elite Flag Knowledge](https://elite-flag-knowledge.web.app): a flag puzzle game that runs in the browser.
+
 **Tools:** Python, C/C++, AI-assisted development (Claude Code), Blender, OrcaSlicer.
 
 [LinkedIn](https://linkedin.com/in/barismert)
